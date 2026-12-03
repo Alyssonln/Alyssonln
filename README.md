@@ -1,23 +1,24 @@
-# 👨‍💻 Alysson Nunes
+# Alysson Nunes
 
-**`Desenvolvedor Backend .NET/C#`**
+**Back-end .NET Developer** · C# · ASP.NET Core · EF Core · SQL Server · AI-Assisted Software Engineering
 
-Me chamo Alysson Leandro Nunes, estudante de Análise e Desenvolvimento de Sistemas.
-Atualmente focado no desenvolvimento backend com C#, .NET, construção de APIs RESTful e modelagem de banco de dados SQL.
+Desenvolvedor back-end .NET em Pernambuco, Brasil, disponível para trabalho remoto e para mudança.
 
-Aqui compartilho minha jornada: estudos, testes, projetos pessoais e muita prática.
+## Em produção
 
-> Este GitHub é meu portfólio em construção — onde cada repositório representa um passo na minha evolução.
+**Sistema de gestão da Clínica Mind**: desenvolvido do zero como freelancer, hoje usado por 15 a 20 profissionais (agendamento, prontuário eletrônico, controle financeiro). React, TypeScript e Firebase. O código é privado por conter dados do cliente. Site: [mindclinicapsi.com.br](https://mindclinicapsi.com.br)
 
----
+## Projetos
 
-![C#](https://skillicons.dev/icons?i=cs)&nbsp;&nbsp;&nbsp;
-![.NET](https://skillicons.dev/icons?i=dotnet)&nbsp;&nbsp;&nbsp;
-![SQL Server](https://skillicons.dev/icons?i=postgres)&nbsp;&nbsp;&nbsp;
-![Docker](https://skillicons.dev/icons?i=docker)&nbsp;&nbsp;&nbsp;
-![TypeScript](https://skillicons.dev/icons?i=ts)&nbsp;&nbsp;&nbsp;
-![JavaScript](https://skillicons.dev/icons?i=js)&nbsp;&nbsp;&nbsp;
-![React](https://skillicons.dev/icons?i=react)&nbsp;&nbsp;&nbsp;
-![Git](https://skillicons.dev/icons?i=git)
+- **[JobTracker](https://github.com/Alyssonln/job-tracker)**: rastreador de candidaturas em .NET 10 + React, conduzido com engenharia de software assistida por IA. Eu decido a arquitetura (ADRs), especifico e quebro o trabalho em issues; um agente de IA implementa; eu reviso, testo e refatoro cada pull request. O processo está nas [issues](https://github.com/Alyssonln/job-tracker/issues) e nos [pull requests](https://github.com/Alyssonln/job-tracker/pulls).
+- **[ProductClientHub](https://github.com/Alyssonln/ProductClientHub)** e **[TaskManager](https://github.com/Alyssonln/TaskManager)**: APIs REST em C# que escrevi durante os estudos de .NET.
 
----
+## Stack
+
+![C#](https://skillicons.dev/icons?i=cs,dotnet,azure,docker,githubactions,react,ts,git)
+
+C# · .NET · ASP.NET Core · Entity Framework Core · SQL Server · xUnit · Docker · GitHub Actions · Azure · React · TypeScript
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/alysson-nunes) · alyssonlnunes@gmail.com
