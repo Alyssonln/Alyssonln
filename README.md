@@ -1,8 +1,8 @@
 # Alysson Nunes
 
-**Back-end .NET Developer** · C# · ASP.NET Core · EF Core · SQL Server · AI-Assisted Software Engineering
+**Back-end .NET Developer** · C# · ASP.NET Core · EF Core · SQL Server
 
-Desenvolvedor back-end .NET em Pernambuco, Brasil, disponível para trabalho remoto e para mudança.
+Desenvolvedor back-end .NET em Pernambuco, Brasil, disponível para trabalho remoto e para mudança. Uso ferramentas de IA no dia a dia do desenvolvimento, com processo: defino escopo e arquitetura, quebro o trabalho em issues, reviso e testo cada entrega.
 
 ## Em produção
 
