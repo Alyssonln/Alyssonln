@@ -10,7 +10,7 @@ Desenvolvedor back-end .NET em Pernambuco, Brasil, disponível para trabalho rem
 
 ## Projetos
 
-- **[JobTracker](https://github.com/Alyssonln/job-tracker)**: rastreador de candidaturas em .NET 10 + React, conduzido com engenharia de software assistida por IA. Eu decido a arquitetura (ADRs), especifico e quebro o trabalho em issues; um agente de IA implementa; eu reviso, testo e refatoro cada pull request. O processo está nas [issues](https://github.com/Alyssonln/job-tracker/issues) e nos [pull requests](https://github.com/Alyssonln/job-tracker/pulls).
+- **[Ata de frequência](https://github.com/Alyssonln/frequencia)**: programa desktop para Windows que substitui o controle de frequência em papel de uma pequena empresa. C# / .NET 10, WPF, SQLite com EF Core, PDF via WebView2, backup no Supabase sem chaves secretas no instalador e 81 testes. Conduzido com engenharia de software assistida por IA: eu defino escopo e arquitetura, especifico e quebro o trabalho em issues; um agente de IA implementa; eu reviso e testo cada entrega. O processo está nas [issues](https://github.com/Alyssonln/frequencia/issues?q=is%3Aissue).
 - **[ProductClientHub](https://github.com/Alyssonln/ProductClientHub)** e **[TaskManager](https://github.com/Alyssonln/TaskManager)**: APIs REST em C# que escrevi durante os estudos de .NET.
 
 ## Stack
