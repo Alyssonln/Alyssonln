@@ -8,9 +8,11 @@ Desenvolvedor em Pernambuco, Brasil, disponível para trabalho remoto e para mud
 
 **Sistema de gestão da Clínica Mind**: desenvolvido do zero como freelancer, hoje usado por 15 a 20 profissionais (agendamento, prontuário eletrônico, controle financeiro). React, TypeScript e Firebase. O código é privado por conter dados do cliente. Site: [mindclinicapsi.com.br](https://mindclinicapsi.com.br)
 
-## Projetos
+**Controle de frequência**: aplicação desktop para Windows que substitui o controle de frequência em papel de uma pequena empresa. Desenvolvida com C# e .NET 10, WPF, SQLite e EF Core. Possui registro de frequência, acompanhamento de pendências, relatórios mensais, geração de fichas em PDF, backup automático na nuvem e restauração em um novo computador.
+[Controle de frequência](https://github.com/Alyssonln/Frequencia)
 
-- **[Ata de frequência](https://github.com/Alyssonln/frequencia)**: programa desktop para Windows que substitui o controle de frequência em papel de uma pequena empresa. C# / .NET 10, WPF, SQLite com EF Core, PDF via WebView2, backup no Supabase sem chaves secretas no instalador e 81 testes. Conduzido com engenharia de software assistida por IA: eu defino escopo e arquitetura, especifico e quebro o trabalho em issues; um agente de IA implementa; eu reviso e testo cada entrega. O processo está nas [issues](https://github.com/Alyssonln/frequencia/issues?q=is%3Aissue).
+## Outros projetos
+
 - **[ProductClientHub](https://github.com/Alyssonln/ProductClientHub)** e **[TaskManager](https://github.com/Alyssonln/TaskManager)**: APIs REST em C# que escrevi durante os estudos de .NET.
 
 ## Stack
