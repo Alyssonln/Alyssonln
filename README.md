@@ -2,7 +2,7 @@
 
 **Software Engineer** | C# | .NET | TypeScript | React | React Native | SQL Server | Docker
 
-Desenvolvedor back-end .NET em Pernambuco, Brasil, disponível para trabalho remoto e para mudança. Uso ferramentas de IA no dia a dia do desenvolvimento, com processo: defino escopo e arquitetura, quebro o trabalho em issues, reviso e testo cada entrega.
+Desenvolvedor em Pernambuco, Brasil, disponível para trabalho remoto e para mudança. Uso ferramentas de IA no dia a dia do desenvolvimento, com processo: defino escopo e arquitetura, quebro o trabalho em issues, reviso e testo cada entrega.
 
 ## Em produção
 
