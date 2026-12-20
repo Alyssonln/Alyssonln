@@ -10,8 +10,6 @@ Desenvolvedor em Pernambuco, Brasil, disponível para trabalho remoto e para mud
 
 **[▶ Testar a demonstração](https://ticketgate.kindbay-dc49519f.brazilsouth.azurecontainerapps.io)** (sem cadastro; a primeira abertura pode levar alguns segundos)
 
-[![Página inicial do TicketGate](https://raw.githubusercontent.com/Alyssonln/TicketGate/main/docs/images/catalog.jpg)](https://ticketgate.kindbay-dc49519f.brazilsouth.azurecontainerapps.io)
-
 ## Em produção
 
 **Sistema de gestão da Clínica Mind**: desenvolvido do zero como freelancer, hoje usado por 15 a 20 profissionais (agendamento, prontuário eletrônico, controle financeiro). React, TypeScript e Firebase. O código é privado por conter dados do cliente. Site: [mindclinicapsi.com.br](https://mindclinicapsi.com.br)
