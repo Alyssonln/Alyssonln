@@ -1,6 +1,6 @@
 # Alysson Nunes
 
-**Software Engineer** | C# | .NET | TypeScript | React | SQL Server | Docker
+**Desenvolvedor Full Stack** | C# | .NET | React | TypeScript | PostgreSQL | SQL Server | Azure | Docker
 
 Desenvolvedor em Pernambuco, Brasil, disponível para trabalho remoto e para mudança. Uso ferramentas de IA no dia a dia do desenvolvimento, com processo: defino escopo e arquitetura, quebro o trabalho em issues, reviso e testo cada entrega.
 
