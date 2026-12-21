@@ -12,9 +12,9 @@ Desenvolvedor em Pernambuco, Brasil, disponível para trabalho remoto e para mud
 
 ## Em produção
 
-**Sistema de gestão da Clínica Mind**: desenvolvido do zero como freelancer, hoje usado por 15 a 20 profissionais (agendamento, prontuário eletrônico, controle financeiro). React, TypeScript e Firebase. O código é privado por conter dados do cliente. Site: [mindclinicapsi.com.br](https://mindclinicapsi.com.br)
+**Clínica Mind**: desenvolvido do zero como freelancer, hoje usado por 15 a 20 profissionais (agendamento, prontuário eletrônico, controle financeiro). React, TypeScript e Firebase. O código é privado por conter dados do cliente. Site: [mindclinicapsi.com.br](https://mindclinicapsi.com.br)
 
-**Controle de frequência**: aplicação desktop para Windows que substitui o controle de frequência em papel de uma pequena empresa. Desenvolvida com C# e .NET 10, WPF, SQLite e EF Core. Possui registro de frequência, acompanhamento de pendências, relatórios mensais, geração de fichas em PDF, backup automático na nuvem e restauração em um novo computador.
+**CheckIn**: aplicação desktop para Windows que substitui o controle de frequência em papel de uma pequena empresa. Desenvolvida com C# e .NET 10, WPF, SQLite e EF Core. Possui registro de frequência, acompanhamento de pendências, relatórios mensais, geração de fichas em PDF, backup automático na nuvem e restauração em um novo computador.
 [Controle de frequência](https://github.com/Alyssonln/Controle-de-frequencia)
 
 ## Outros projetos
